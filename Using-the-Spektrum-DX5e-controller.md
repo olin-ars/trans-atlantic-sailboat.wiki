@@ -9,5 +9,5 @@ To connect ("bind") a new controller to the USB dongle, simply do the following:
 5. You're done!
 
 # Manuals
-[Spektrum SPMWS1000 wireless USB dongle](https://www.spektrumrc.com/ProdInfo/Files/SPMWS1000-Manual-MULTI.pdf)
-[Spektrum DX5e wireless controller](https://www.spektrumrc.com/ProdInfo/Files/SPMR5510-Manual_EN.pdf)
+  * [Spektrum SPMWS1000 wireless USB dongle](https://www.spektrumrc.com/ProdInfo/Files/SPMWS1000-Manual-MULTI.pdf)
+  * [Spektrum DX5e wireless controller](https://www.spektrumrc.com/ProdInfo/Files/SPMR5510-Manual_EN.pdf)
