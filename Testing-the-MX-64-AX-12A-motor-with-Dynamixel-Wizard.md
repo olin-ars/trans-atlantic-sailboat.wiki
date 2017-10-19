@@ -33,3 +33,5 @@ https://docs.isy.liu.se/pub/VanHeden/DataSheets/MX-64T.pdf
 https://docs.isy.liu.se/pub/VanHeden/DataSheets/AX-12.pdf
 
 Additional documentation can be found in the google drive folder "OARS Team Share\2017-18\Electrical_Software\Motors Dynamixel"
+
+For later reference: http://forums.trossenrobotics.com/showthread.php?8130-Is-it-easy-to-use-MX-64-MX-28-AX-12A-all-together&p=72384#post72384
