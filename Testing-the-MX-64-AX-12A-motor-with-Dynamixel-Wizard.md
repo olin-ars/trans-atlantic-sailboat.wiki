@@ -1,5 +1,5 @@
 # Things needed up front
-- ROBOTIS Dynamixel MX-64 (obviously :))
+- ROBOTIS Dynamixel MX-64 or AX-12A (obviously :))
 - ROBOTIS USB to Dynamixel Adapter
 - 12V Power Supply
 - DC-Jack-to-Dynamixel's-3-pin-connector cable
