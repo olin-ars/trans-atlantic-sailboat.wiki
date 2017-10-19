@@ -17,8 +17,7 @@ http://en.robotis.com/BlueAD/board.php?bbs_id=downloads&mode=view&bbs_no=1152561
 5. Press the Connect button from the toolbar
 6. Search for 1000000 and 57.... bandwidth. After the Dynamixel Wizard found a motor, it will display its ID in the left tree view. If you see all the connected motors you want to see there you can stop the search.
 7. By double clicking on the motor ID in the tree you see all its current register values. If you apply changes here, the motor will change its behavior according to the value you put in.
-8. 
-"Torque enabled" ON/OFF is basically the on/off switch for the motor
+8. "Torque enabled" ON/OFF is basically the on/off switch for the motor
 Both motors have these two modes:
 - Wheel mode: By setting the moving speed, it spins like a wheel would do
 - Joint mode: By setting a goal position it will turn t this position
