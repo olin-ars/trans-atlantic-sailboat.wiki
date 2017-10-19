@@ -31,3 +31,5 @@ MX-64 also has
 # Datasheets
 https://docs.isy.liu.se/pub/VanHeden/DataSheets/MX-64T.pdf
 https://docs.isy.liu.se/pub/VanHeden/DataSheets/AX-12.pdf
+
+Additional documentation can be found in the google drive folder "OARS Team Share\2017-18\Electrical_Software\Motors Dynamixel"
