@@ -20,7 +20,8 @@ http://en.robotis.com/BlueAD/board.php?bbs_id=downloads&mode=view&bbs_no=1152561
 8. "Torque enabled" ON/OFF is basically the on/off switch for the motor
 Both motors have these two modes:
 - Wheel mode: By setting the moving speed, it spins like a wheel would do
-- Joint mode: By setting a goal position it will turn t this position
+- Joint mode: By setting a goal position it will turn to this position
+
 MX-64 also has 
 - Multi Turn Mode: Its some kind of joint mode, where you can enter values up to 32000. A value of 720 for example means that it turns to position 0 by rotating twice.
 - Torque Control: This allows to specify a goal torque, overrides joint or wheel mode and just uses this torque value to operate
