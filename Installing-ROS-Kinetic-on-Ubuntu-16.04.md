@@ -16,17 +16,11 @@ The following instructions are an abbreviated, consolidated version of [the offi
 
 There are three prepackaged versions of ROS you can choose from. Which one you pick will depend on your needs for the computer you're installing ROS on.
 
-a) **Desktop-Full Install (Recommended for laptops/desktops)**: ROS, [rqt](http://wiki.ros.org/rqt), [rviz](http://wiki.ros.org/rviz), robot-generic libraries, 2D/3D simulators, navigation and 2D/3D perception
+  * **Desktop-Full Install (Recommended for laptops/desktops)**: ROS, [rqt](http://wiki.ros.org/rqt), [rviz](http://wiki.ros.org/rviz), robot-generic libraries, 2D/3D simulators, navigation and 2D/3D perception: `sudo apt-get install ros-kinetic-desktop-full`
 
-   `sudo apt-get install ros-kinetic-desktop-full`
+  * **Desktop Install**: ROS, [rqt](http://wiki.ros.org/rqt), [rviz](http://wiki.ros.org/rviz) and robot-generic libraries: `sudo apt-get install ros-kinetic-desktop`
 
-b) **Desktop Install**: ROS, [rqt](http://wiki.ros.org/rqt), [rviz](http://wiki.ros.org/rviz) and robot-generic libraries
-
-   `sudo apt-get install ros-kinetic-desktop`
-
-c) **ROS-Base (Bare Bones)**: ROS package, build and communication libraries. No GUI tools. **Good for installing on Raspberry Pis and ODROIDs.**
-
-   `sudo apt-get install ros-kinetic-ros-base`
+  * **ROS-Base (Bare Bones)**: ROS package, build and communication libraries. No GUI tools. **Good for installing on Raspberry Pis and ODROIDs**: `sudo apt-get install ros-kinetic-ros-base`
 
 If you decide you need more packages at a later date, you can always install them. Refer to [the main guide](http://wiki.ros.org/kinetic/Installation/Ubuntu) for instructions.
 
