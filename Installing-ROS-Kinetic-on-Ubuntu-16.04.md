@@ -46,4 +46,4 @@ If you decide you need more packages at a later date, you can always install the
    sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential
    ```
 
-That's it!
+If you'd like to use Paul Ruvolo's robotic Neato vacuums, [follow the instructions here](https://sites.google.com/site/comprobo17/how-to/setting-up-your-environment) to get a copy of all his CompRobo code. Otherwise, that's it!
