@@ -12,7 +12,7 @@ We could break up our tasks into two: receiving commands from the RC controller 
 
 In ROS, each module is called a "node," and nodes communicate over by sending "messages" over "topics" (which are just message channels). Therefore, we could diagram our system like so:
 
-![RC sailboat ROS implementation system diagram](https://imgur.com/9bXkcRd.png)
+![RC sailboat ROS implementation system diagram](https://imgur.com/94vMUHO.png)
 
 #### RC Listener
 
