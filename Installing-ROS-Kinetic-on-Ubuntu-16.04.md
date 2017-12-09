@@ -1,5 +1,7 @@
 The following instructions are an abbreviated, consolidated version of [the official ROS Kinetic installation guide](http://wiki.ros.org/kinetic/Installation/Ubuntu). Please refer to that if you need more information.
 
+**Note: These instructions are for installing ROS on a laptop or desktop computer. If you need to install ROS on a Raspberry Pi, please follow [these instructions](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi).**
+
 # Installation
 
 ## 1 Prerequisites
