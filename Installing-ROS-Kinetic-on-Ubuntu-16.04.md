@@ -8,6 +8,7 @@ The following instructions are an abbreviated, consolidated version of [the offi
 
 2. Add the public key for the ROS repo and update the APT package index
    ```bash
+   sudo apt install dirmngr
    sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
    sudo apt-get update
    ```
@@ -33,7 +34,7 @@ If you decide you need more packages at a later date, you can always install the
    rosdep update
    ```
 
-2. It's also convenient to have your terminal automatically set pertinent ROS environment variables whenever you open a terminal.
+2. It's also convenient to have your terminal automatically set pertinent ROS environment variables whenever you open it.
 
    ```bash
    echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
