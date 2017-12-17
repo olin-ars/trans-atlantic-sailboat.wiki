@@ -1,6 +1,9 @@
 The following instructions are an abbreviated, consolidated version of [the official ROS Kinetic installation guide](http://wiki.ros.org/kinetic/Installation/Ubuntu). Please refer to that if you need more information.
 
-**Note: These instructions are for installing ROS on a laptop or desktop computer. If you need to install ROS on a Raspberry Pi, please follow [these instructions](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi).**
+**Note: These instructions are for installing ROS on a laptop or desktop computer. If you need to install ROS on a Raspberry Pi, please follow [these instructions](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi).
+If you were to use Twist from geometry_msgs.msg (or any other standard msg type) a common source of import errors is to forget to include the necessary ROS <run_depend> line in your package's package.xml file. In the case of Twist, the package.xml file has to include the line: 
+<run_depend>geometry_msgs</run_depend>
+so that it can be imported in the script. Another import error would happen, if you followed tutorial on the site linked above and didn't put the common messages into the src folder of your workspace. To use Twist, you would need to additionally download common messages from here: https://github.com/ros/common_msgs and place it in the src folder. Then run catkin_make in your workspace again. It will install all common message type including geometry_msgs. If you only want geometry messages then download the geometry_msgs folder. **
 
 # Installation
 
