@@ -65,7 +65,11 @@ Now switch back to PyCharm and do the following:
   * Click OK
   * Click OK again
 
-Now if you just give PyCharm a couple minutes to update its package index, then you should be good to go for running and debugging ROS nodes on your computer. If you want to connect to and debug a ROS node running on another computer (like the boat's computer), then continue on to the section below. If this is all you need for now, then you're done!
+Now if you just give PyCharm a couple minutes to update its package index, then you should be good to go for running and debugging ROS nodes on your computer.
+
+## Running a Python file for the first time
+
+To run a Python file for the first time, go up to the Run menu at the top of the window and then click on Run. In the window that pops up, click on the name of the file. Once you've done this once, you can run the file again using the green arrow in the top-right corner of the window. (The icon to the right of that will launch the Python script in debug mode, so you can use breakpoints, which is really cool if you've never done it before -- it's how real programmers debug, 1000x better than just adding `print` statements, IMHO.)
 
 ## Connecting to a Python interpreter on another computer
 
