@@ -7,3 +7,5 @@ These instructions need some proofing/editing/verifying, but I believe they'll g
 5) Proceed through all the screens/pages, selecting T-Mobile LTE as the provider.
 6) Pray to God and sacrifice your mozzarella sticks.
 7) Edit this wiki to make it more reflective of reality, either by correcting it or by making it sound more legit.
+
+If those instructions don't work, maybe try [this](https://www.emnify.com/2015/06/18/how-to-fit-a-raspberry-pi-with-mobile-connectivity/) up until (but not including) "Add ppp interface configuration."
